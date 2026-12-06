@@ -7,6 +7,9 @@ https://bhrtstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 group-title="BiH",BN TV
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 
+#EXTINF:-1 group-title="BiH",RTRS
+https://uzivo.rtrs.tv/tv/live/index.m3u8
+
 #EXTINF:-1 group-title="BiH",RTRS Plus
 https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
 
