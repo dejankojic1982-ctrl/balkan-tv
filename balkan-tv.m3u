@@ -1,150 +1,123 @@
 #EXTM3U
-# TEST RUNDA 6 - Vavoo javni play URL-ovi sa source headerima
-# Potvrdjeno rade: T01 T02 T07 T11 T12 T13 T14 T15 T24 T36 T37 T38 T39 T40 T41 T42 T43 T44 T48 T53 T57 T59 T61 T68 T69
-# Novi kandidati: T72-T85
 
-#EXTINF:-1 group-title="POTVRDJENO RADI",T01 BN TV
-https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T02 Pink TV
-https://edge8.pink.rs/pinktv/index.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T07 BHRT
+#EXTINF:-1 tvg-id="BHRT.ba@SD" group-title="BiH",BHRT
 #EXTVLCOPT:http-user-agent=Android
 https://bhrtstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 
-#EXTINF:-1 group-title="POTVRDJENO RADI",T11 Narodna TV
-https://edge8.pink.rs/narodnatv/playlist.m3u8
+#EXTINF:-1 group-title="BiH",BN TV
+https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 
-#EXTINF:-1 group-title="POTVRDJENO RADI",T12 Kurir TV
-https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T13 RTV 1
-http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T14 RTV 2
-http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T15 TVCG MNE
-https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T24 RT Balkan
-https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T36 RTV Zenica
-https://stream.rtvze.ba/live/123/123.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T37 RTV Herceg-Bosne
+#EXTINF:-1 tvg-id="RTVHB.ba@SD" group-title="BiH",RTV Herceg-Bosne
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
 
-#EXTINF:-1 group-title="POTVRDJENO RADI",T38 CMC TV
-https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="BiH",RTV Zenica
+https://stream.rtvze.ba/live/123/123.m3u8
 
-#EXTINF:-1 group-title="POTVRDJENO RADI",T39 Klape i Tambure TV
-https://stream.cmctv.hr:49998/kit/live.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T40 TV Nova - lokalna
-https://stream.agatin.hr:3727/live/tvnovalive.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T41 Diadora TV
-https://diadoratv.stream/live/diadora/playlist.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T42 TV Jadran
-https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T43 Libertas TV
-https://stream.luci.xyz/hls/LTV.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T44 SBTV
-https://live.leveex.hr/hls/live.m3u8
-
-#EXTINF:-1 group-title="POTVRDJENO RADI",T48 TV Hram
-https://vod1.laki.eu/live/hram/index.m3u8
-
-#EXTINF:-1 group-title="NOVO SRB",T53 RTV Novi Pazar
-https://tv.rtvnp.rs/stream.m3u8
-
-#EXTINF:-1 group-title="NOVO SRB",T57 TV Pi Kanal
-https://stream.pikanal.rs/pikanal/pgm.m3u8
-
-#EXTINF:-1 group-title="NOVO HR",T59 STV Hrvatska
-http://89.201.163.244:8080/hls/hdmi.m3u8
-
-#EXTINF:-1 group-title="NOVO HR",T61 Kanal Ri
-https://live.kanal-ri.click/LiveApp/streams/B6HK3voDwNsRQoLm1124882102135504.m3u8
-
-#EXTINF:-1 group-title="NOVO BIH",T68 Televizija 5
+#EXTINF:-1 tvg-id="Televizija5.ba@SD" group-title="BiH",Televizija 5
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
 
-#EXTINF:-1 group-title="NOVO BIH",T69 Televizija M
-https://live.tv-m.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NewsmaxBalkans.ba@SD" group-title="BiH",Newsmax Balkans
+https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T72 HRT 1 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/450526005/index.m3u8
+#EXTINF:-1 tvg-id="MariaPlusVisionMedjugorje.ba@SD" group-title="BiH",María+Visión Medjugorje
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T73 HRT 2 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/1568276965/index.m3u8
+#EXTINF:-1 group-title="BiH",Malta
+https://webtvstream.bhtelecom.ba/malta.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T74 HRT 3 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/1612326997/index.m3u8
+#EXTINF:-1 tvg-id="CMCTV.hr@SD" group-title="Hrvatska",CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T75 HRT 4 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/3527078981/index.m3u8
+#EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" group-title="Hrvatska",Klape i Tambure TV
+https://stream.cmctv.hr:49998/kit/live.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T76 RTL Hrvatska - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/4154768953/index.m3u8
+#EXTINF:-1 tvg-id="STV.hr@SD" group-title="Hrvatska",STV
+http://89.201.163.244:8080/hls/hdmi.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T77 RTL Kockica - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/3920461683/index.m3u8
+#EXTINF:-1 tvg-id="TVNova.hr@SD" group-title="Hrvatska",TV Nova
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8
 
-#EXTINF:-1 group-title="VAVOO HR",T78 Nova TV Hrvatska - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/2223753201/index.m3u8
+#EXTINF:-1 tvg-id="DiadoraTV.hr@SD" group-title="Hrvatska",Diadora TV
+https://diadoratv.stream/live/diadora/playlist.m3u8
 
-#EXTINF:-1 group-title="VAVOO SRB",T79 RTS 1 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/3977868689/index.m3u8
+#EXTINF:-1 tvg-id="TVJadran.hr@SD" group-title="Hrvatska",TV Jadran
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 
-#EXTINF:-1 group-title="VAVOO SRB",T80 RTS 2 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/2864254785/index.m3u8
+#EXTINF:-1 tvg-id="SBTV.hr@SD" group-title="Hrvatska",SBTV
+https://live.leveex.hr/hls/live.m3u8
 
-#EXTINF:-1 group-title="VAVOO SRB",T81 RTS 3 - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/2547590897/index.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr@SD" group-title="Hrvatska",Shift TV
+https://hls.shift.tv/live/shifttv/playlist.m3u8
 
-#EXTINF:-1 group-title="VAVOO SRB",T82 Prva TV - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/50943656/index.m3u8
+#EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr@SD" group-title="Hrvatska",Radio Televizija Banovina
+https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=
 
-#EXTINF:-1 group-title="VAVOO SRB",T83 Happy TV - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/1442214730/index.m3u8
+#EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" group-title="Hrvatska",Bravo! Kids TV
+https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 
-#EXTINF:-1 group-title="VAVOO BIH",T84 Nova BH - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/4232673163/index.m3u8
+#EXTINF:-1 tvg-id="RTS2.rs@SD" group-title="Srbija",RTS 2
+https://webtvstream.bhtelecom.ba/rts2.m3u8
 
-#EXTINF:-1 group-title="VAVOO BIH",T85 Pink BH - Vavoo
-#EXTVLCOPT:http-user-agent=VAVOO/2.6
-#EXTVLCOPT:http-referrer=https://vavoo.tv
-https://www.vavoo.to/play/2333021344/index.m3u8
+#EXTINF:-1 group-title="Srbija",RTV 1
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+
+#EXTINF:-1 group-title="Srbija",RTV 2
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+
+#EXTINF:-1 group-title="Srbija",Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+
+#EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" group-title="Srbija",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
+
+#EXTINF:-1 tvg-id="SandzakTV.rs@SD" group-title="Srbija",Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
+
+#EXTINF:-1 tvg-id="TVPiKanal.rs@SD" group-title="Srbija",TV Pi Kanal
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+
+#EXTINF:-1 tvg-id="TVPanon.rs@SD" group-title="Srbija",TV Panon
+https://stream2.nmih.hu:4102/live.m3u8
+
+#EXTINF:-1 tvg-id="TVHram.rs@SD" group-title="Srbija",TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
+
+#EXTINF:-1 tvg-id="SciFi.rs@SD" group-title="Srbija",Sci Fi
+https://webtvstream.bhtelecom.ba/sci-fi.m3u8
+
+#EXTINF:-1 tvg-id="KitchenTV.rs@SD" group-title="Srbija",Kitchen TV
+http://213.91.179.28:8000/play/a03n
+
+#EXTINF:-1 tvg-id="ZICOTV.rs@SD" group-title="Srbija",ZICO TV
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+
+#EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" group-title="Srbija",TDI Radio TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+
+#EXTINF:-1 tvg-id="RadioHitFMTV.rs@SD" group-title="Srbija",Radio Hit FM TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
+
+#EXTINF:-1 tvg-id="RadioKarolinaTV.rs@SD" group-title="Srbija",Radio Karolina TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
+
+#EXTINF:-1 tvg-id="RadioLolaTV.rs@SD" group-title="Srbija",Radio Lola TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
+
+#EXTINF:-1 tvg-id="TVCGMNE.me@SD" group-title="Crna Gora",TVCG MNE
+https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVNiksic.me@SD" group-title="Crna Gora",TV Niksic
+https://tv.rtv-niksic.me/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="TVTeuta.me@SD" group-title="Crna Gora",TV Teuta
+http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
+
+
+#EXTINF:-1 group-title="Na provjeri",RTRS Plus
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVBap.rs@SD" group-title="Na provjeri",RTV Bap
+https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" group-title="Na provjeri",SOS Kanal Plus
+https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
