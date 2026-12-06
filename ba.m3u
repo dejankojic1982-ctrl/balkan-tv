@@ -7,6 +7,9 @@ https://bhrtstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 group-title="BiH",BN TV
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 
+#EXTINF:-1 group-title="BiH",RTRS Plus
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RTVHB.ba@SD" group-title="BiH",RTV Herceg-Bosne
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
 
@@ -24,6 +27,3 @@ https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
 
 #EXTINF:-1 group-title="BiH",Malta
 https://webtvstream.bhtelecom.ba/malta.m3u8
-
-#EXTINF:-1 group-title="Na provjeri",RTRS Plus
-https://pluslive.rtrs.tv/plus/plus/playlist.m3u8

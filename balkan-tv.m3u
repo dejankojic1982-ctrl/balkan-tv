@@ -7,6 +7,9 @@ https://bhrtstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 group-title="BiH",BN TV
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 
+#EXTINF:-1 group-title="BiH",RTRS Plus
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RTVHB.ba@SD" group-title="BiH",RTV Herceg-Bosne
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
 
@@ -106,6 +109,12 @@ https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9
 #EXTINF:-1 tvg-id="RadioLolaTV.rs@SD" group-title="Srbija",Radio Lola TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
 
+#EXTINF:-1 tvg-id="RTVBap.rs@SD" group-title="Srbija",RTV Bap
+https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" group-title="Srbija",SOS Kanal Plus
+https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVCGMNE.me@SD" group-title="Crna Gora",TVCG MNE
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 
@@ -114,12 +123,3 @@ https://tv.rtv-niksic.me/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TVTeuta.me@SD" group-title="Crna Gora",TV Teuta
 http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Na provjeri",RTRS Plus
-https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RTVBap.rs@SD" group-title="Na provjeri",RTV Bap
-https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" group-title="Na provjeri",SOS Kanal Plus
-https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
